@@ -1,0 +1,9 @@
+pandas
+kaggle
+torch
+transformers
+numpy
+ipykernel
+scikit-learn
+streamlit 
+plotly
